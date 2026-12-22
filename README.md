@@ -14,7 +14,7 @@ Maintained by [Phuc114](https://github.com/Phuc114).
 
 ## Original project contributions
 
-The original repository credits the following work to [Novem07](https://github.com/Novem07), alongside contributions and integration work from the rest of the team:
+The original project was a team effort that included [Phuc114](https://github.com/Phuc114) and other contributors. The original repository credits the following work to [Novem07](https://github.com/Novem07), alongside contributions and integration work from the wider team:
 
 - **AI travel features:** implemented the premium AI chat flow and travel-aware image recognition, including result handling and recognition history.
 - **Trip planning and sharing:** integrated the trip-planning service and implemented share links, a public web viewer, and deep-link handling.
