@@ -2,6 +2,8 @@
 
 A team-built travel application for exploring destinations in Vietnam, planning trips, and discovering travel information. The project combines a Flutter user app and web admin interface with Supabase services and a Python recommendation and trip-planning service.
 
+Original team project: [altheatomic/hello-vietnam](https://github.com/altheatomic/hello-vietnam).
+
 ## Features
 
 - Explore destinations and travel content, with recommendations and trip planning.
