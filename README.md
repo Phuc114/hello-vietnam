@@ -2,8 +2,6 @@
 
 A team-built travel application for exploring destinations in Vietnam, planning trips, and discovering travel information. The project combines a Flutter user app and web admin interface with Supabase services and a Python recommendation and trip-planning service.
 
-Maintained by [Phuc114](https://github.com/Phuc114).
-
 ## Features
 
 - Explore destinations and travel content, with recommendations and trip planning.
@@ -14,7 +12,7 @@ Maintained by [Phuc114](https://github.com/Phuc114).
 
 ## Original project contributions
 
-The original project was a team effort that included [Phuc114](https://github.com/Phuc114) and other contributors. The original repository credits the following work to [Novem07](https://github.com/Novem07), alongside contributions and integration work from the wider team:
+The original project was a team effort that included [Phuc114](https://github.com/Phuc114) and other contributors.
 
 - **AI travel features:** implemented the premium AI chat flow and travel-aware image recognition, including result handling and recognition history.
 - **Trip planning and sharing:** integrated the trip-planning service and implemented share links, a public web viewer, and deep-link handling.
