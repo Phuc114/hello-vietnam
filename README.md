@@ -2,9 +2,7 @@
 
 A team-built travel application for exploring destinations in Vietnam, planning trips, and discovering travel information. The project combines a Flutter user app and web admin interface with Supabase services and a Python recommendation and trip-planning service.
 
-> **BA Case Study & Portfolio:** View the full Business Analysis documentation (PRD, Content Freshness state machine, Stripe checkout audit, and 13-case UAT checklist) at [Hello Vietnam BA Case Study](https://caophamhoangthai.notion.site/4241c7e5520f81f5a14ff04d71e4f937) | [Full BA Portfolio](https://caophamhoangthai.notion.site/4241c7e5520f8143ace2d3f47546f59d).
->
-> **Portfolio snapshot:** This repository is a personal mirror and documentation snapshot of our VNU-HCM graduation team project (original team repository with full commit history: [altheatomic/hello-vietnam](https://github.com/altheatomic/hello-vietnam), Feb–Aug 2026). The contributions below reflect work authored by [Novem07](https://github.com/Novem07) in the original `final` branch alongside other team members.
+Maintained by [Phuc114](https://github.com/Phuc114).
 
 ## Features
 
@@ -14,9 +12,9 @@ A team-built travel application for exploring destinations in Vietnam, planning 
 - Report potentially outdated place information and review data freshness in the admin interface.
 - Manage a premium subscription using a Stripe sandbox checkout flow.
 
-## My contributions
+## Original project contributions
 
-Commit history attributes the following work to **Novem07**, alongside contributions and integration work from the rest of the team:
+The original repository credits the following work to [Novem07](https://github.com/Novem07), alongside contributions and integration work from the rest of the team:
 
 - **AI travel features:** implemented the premium AI chat flow and travel-aware image recognition, including result handling and recognition history.
 - **Trip planning and sharing:** integrated the trip-planning service and implemented share links, a public web viewer, and deep-link handling.
